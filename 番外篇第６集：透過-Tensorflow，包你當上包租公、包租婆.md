@@ -70,12 +70,6 @@ import tensorflow as tf
 
 # 第一步：實作求 ROI 的函數
 '''
-# 匯入 tensorflow 套件，並使用 tf 簡稱
-import tensorflow as tf
-
-
-# 第一步：實作求 ROI 的函數
-'''
 input:
     pv: Present Value (現值, 期初本金)
     
@@ -86,7 +80,7 @@ input:
         一般儲蓄險，有6年, 7年, 10年為單位
         
     hper: hold-period (持有期數)
-        以年為單位，儲蓄險要放幾年才解約?
+        以年為單位，儲蓄險要放幾年才解約
 
 output:
     roi: Return On Investment (投資報酬率)
