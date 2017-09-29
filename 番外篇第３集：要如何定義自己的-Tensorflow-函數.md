@@ -1,13 +1,15 @@
 
+
 ## ● TensorFlow 是包裝語言
 個人認為 Tensorflow 比較像是一種包裝語言(API大全)
 架構在 Python, Java, C, Go 語言之上
 所以 Tensorflow 沒有自己的語法
-　
+
 但程式語言的共同性是：
 都有 function 功能，這就足以滿足 Tensorflow 的需求
 
-　
+<br>
+
 ## ● 比如，在 2 維空間中，計算兩個點的直線距離 (歐氏距離)，如 [1,2] 到 [5,6] 的距離
 
 ► 用大家都會的 Java 語言來思考
@@ -37,6 +39,7 @@ public class Main {
     }
 }
 ```
+
 
 ► 改用大家都不會的 Python based 的 TensorFlow 語言來思考
 ```python
@@ -101,8 +104,8 @@ dy_op.eval(feed_dict={point1: [1,2], point2:[5,6]}) # -4
 所以，Tensorflow 本身就是由一堆 OP 組成（或由一堆節點組成）
 一個節點串一個節點，形成巨大的 graph
 
-　
-　
+<br>
+
 ## [官方定義] TensorFlow 是什麼：
 ```
 TensorFlow is a programming system in which you represent computations as graphs. Nodes in the graph are called ops (short for operations). An op takes zero or more Tensors, performs some computation, and produces zero or more Tensors.
@@ -110,5 +113,6 @@ TensorFlow is a programming system in which you represent computations as graphs
 TensorFlow 是一個程式設計系統，其中計算是以圖形來表示。 圖中的節點稱為 op (操作operation 的縮寫)。 一個節點 op 可以輸入零個或多個張量，執行一些計算，並產生零個或多個張量。（如附件所示）
 ```
 
-　
+<br>
+
 對 TensorFlow 剛入門，若有寫錯，麻煩各位先進不吝指教
