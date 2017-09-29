@@ -112,6 +112,7 @@ TensorFlow is a programming system in which you represent computations as graphs
 
 TensorFlow 是一個程式設計系統，其中計算是以圖形來表示。 圖中的節點稱為 op (操作operation 的縮寫)。 一個節點 op 可以輸入零個或多個張量，執行一些計算，並產生零個或多個張量。（如附件所示）
 ```
+![](https://github.com/tsungjung411/talk/blob/master/images/00001.jpg)
 
 <br>
 
