@@ -47,6 +47,11 @@ FV = 50000x(1+r)^6 + 50000x(1+r)^5 + 50000x(1+r)^4 + 50000x(1+r)^3 + 50000x(1+r)
 ```
 預期，我可以領回 FV = 321714，只是不知道 r 到底是多少，不知道該儲蓄險 是不是值得投資？
 
+透過 Google 查看方程式的長相
+
+![](https://github.com/tsungjung411/talk/blob/master/images/00005.jpg)
+![](https://github.com/tsungjung411/talk/blob/master/images/00006.jpg)
+
 <br>
 
 # *重點是，我不會解 一元六次方程式* #
